@@ -1,0 +1,45 @@
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: Arial, sans-serif; line-height: 1.6; color: #333; }
+
+/* Navigation */
+nav { display: flex; justify-content: space-between; align-items: center; padding: 1rem 2rem; background: #2e7d32; }
+nav a { color: #fff; text-decoration: none; }
+nav .logo { font-size: 1.5rem; font-weight: bold; }
+nav ul { display: flex; list-style: none; gap: 1.3rem; align-items: center; }
+nav .nav-btn { background: #fff; color: #2e7d32; padding: 0.4rem 1rem; border-radius: 5px; font-weight: bold; }
+
+/* Hero and banners */
+.hero { text-align: center; padding: 5rem 1rem; background: #e8f5e9; }
+.hero h1 { font-size: 2.2rem; margin-bottom: 0.5rem; }
+.slogan { font-style: italic; font-size: 1.2rem; color: #2e7d32; margin-bottom: 1rem; }
+.page-banner { text-align: center; padding: 3rem 1rem; background: #e8f5e9; }
+.page-banner h1 { color: #1b5e20; }
+
+/* Buttons */
+.btn { display: inline-block; margin-top: 1rem; padding: 0.7rem 1.5rem; background: #2e7d32; color: #fff; text-decoration: none; border: none; border-radius: 5px; font-size: 1rem; cursor: pointer; }
+.btn-light { background: #fff; color: #2e7d32; border: 2px solid #2e7d32; margin-left: 0.5rem; }
+
+/* Sections and cards */
+.section { padding: 3rem 1.5rem; text-align: center; }
+.section.alt { background: #f1f8e9; }
+.section h2 { margin-bottom: 1.5rem; color: #1b5e20; }
+.text-block { max-width: 700px; margin: 0 auto 2rem; }
+.cards { display: flex; flex-wrap: wrap; gap: 1.2rem; justify-content: center; }
+.card { flex: 1 1 220px; max-width: 280px; padding: 1.5rem; background: #fff; border-radius: 8px; box-shadow: 0 2px 8px rgba(0,0,0,0.1); }
+.card h3 { color: #2e7d32; margin-bottom: 0.5rem; }
+
+/* Forms */
+.form { max-width: 500px; margin: 0 auto; text-align: left; }
+.form label { display: block; margin-top: 1rem; font-weight: bold; }
+.form input, .form select, .form textarea { width: 100%; padding: 0.6rem; margin-top: 0.3rem; border: 1px solid #bbb; border-radius: 5px; font-size: 1rem; }
+
+/* Footer and WhatsApp button */
+footer { text-align: center; padding: 1.5rem; background: #1b5e20; color: #fff; }
+footer a { color: #c8e6c9; }
+.whatsapp-float { position: fixed; bottom: 20px; right: 20px; background: #25d366; color: #fff; text-decoration: none; padding: 0.8rem 1.2rem; border-radius: 50px; font-weight: bold; box-shadow: 0 3px 10px rgba(0,0,0,0.3); }
+
+/* Phones */
+@media (max-width: 700px) {
+    nav { flex-direction: column; gap: 0.8rem; }
+    nav ul { flex-wrap: wrap; justify-content: center; gap: 0.8rem; }
+}
