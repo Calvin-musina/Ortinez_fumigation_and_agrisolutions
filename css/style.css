@@ -1,42 +1,63 @@
+/* ===== Colours: change a shade here and it changes everywhere ===== */
+:root {
+    --cream: #FFFBEF;
+    --beige: #F3EAD7;
+    --beige-dark: #DDCFAE;
+    --lime: #A6CE39;
+    --lime-dark: #8DB82A;
+    --ink: #3A3A2A;
+    --olive: #4F5D14;
+}
+
 * { margin: 0; padding: 0; box-sizing: border-box; }
-body { font-family: Arial, sans-serif; line-height: 1.6; color: #333; }
+body { font-family: Arial, sans-serif; line-height: 1.6; color: var(--ink); background: var(--cream); }
 
 /* Navigation */
-nav { display: flex; justify-content: space-between; align-items: center; padding: 1rem 2rem; background: #2e7d32; }
-nav a { color: #fff; text-decoration: none; }
-nav .logo { font-size: 1.5rem; font-weight: bold; }
+nav { display: flex; justify-content: space-between; align-items: center; padding: 1rem 2rem; background: var(--lime); }
+nav a { color: var(--ink); text-decoration: none; font-weight: bold; }
+nav .logo { font-size: 1.5rem; }
 nav ul { display: flex; list-style: none; gap: 1.3rem; align-items: center; }
-nav .nav-btn { background: #fff; color: #2e7d32; padding: 0.4rem 1rem; border-radius: 5px; font-weight: bold; }
+nav a:hover { color: var(--olive); }
+nav .nav-btn { background: var(--cream); color: var(--olive); padding: 0.4rem 1rem; border-radius: 5px; }
+nav .nav-btn:hover { background: var(--beige); }
 
 /* Hero and banners */
-.hero { text-align: center; padding: 5rem 1rem; background: #e8f5e9; }
-.hero h1 { font-size: 2.2rem; margin-bottom: 0.5rem; }
-.slogan { font-style: italic; font-size: 1.2rem; color: #2e7d32; margin-bottom: 1rem; }
-.page-banner { text-align: center; padding: 3rem 1rem; background: #e8f5e9; }
-.page-banner h1 { color: #1b5e20; }
+.hero { text-align: center; padding: 5rem 1rem; background: var(--beige); }
+.hero h1 { font-size: 2.2rem; margin-bottom: 0.5rem; color: var(--olive); }
+.slogan { font-style: italic; font-size: 1.2rem; color: var(--olive); margin-bottom: 1rem; }
+.page-banner { text-align: center; padding: 3rem 1rem; background: var(--beige); }
+.page-banner h1 { color: var(--olive); }
 
 /* Buttons */
-.btn { display: inline-block; margin-top: 1rem; padding: 0.7rem 1.5rem; background: #2e7d32; color: #fff; text-decoration: none; border: none; border-radius: 5px; font-size: 1rem; cursor: pointer; }
-.btn-light { background: #fff; color: #2e7d32; border: 2px solid #2e7d32; margin-left: 0.5rem; }
+.btn { display: inline-block; margin-top: 1rem; padding: 0.7rem 1.5rem; background: var(--lime); color: var(--ink); font-weight: bold; text-decoration: none; border: none; border-radius: 5px; font-size: 1rem; cursor: pointer; }
+.btn:hover { background: var(--lime-dark); }
+.btn-light { background: var(--cream); color: var(--olive); border: 2px solid var(--lime); margin-left: 0.5rem; }
+.btn-light:hover { background: var(--beige); }
 
 /* Sections and cards */
 .section { padding: 3rem 1.5rem; text-align: center; }
-.section.alt { background: #f1f8e9; }
-.section h2 { margin-bottom: 1.5rem; color: #1b5e20; }
+.section.alt { background: var(--beige); }
+.section h2 { margin-bottom: 1.5rem; color: var(--olive); }
 .text-block { max-width: 700px; margin: 0 auto 2rem; }
 .cards { display: flex; flex-wrap: wrap; gap: 1.2rem; justify-content: center; }
-.card { flex: 1 1 220px; max-width: 280px; padding: 1.5rem; background: #fff; border-radius: 8px; box-shadow: 0 2px 8px rgba(0,0,0,0.1); }
-.card h3 { color: #2e7d32; margin-bottom: 0.5rem; }
+.card { flex: 1 1 220px; max-width: 280px; padding: 1.5rem; background: #fff; border: 1px solid var(--beige-dark); border-top: 4px solid var(--lime); border-radius: 8px; box-shadow: 0 2px 8px rgba(58,58,42,0.08); }
+.card h3 { color: var(--olive); margin-bottom: 0.5rem; }
 
 /* Forms */
 .form { max-width: 500px; margin: 0 auto; text-align: left; }
 .form label { display: block; margin-top: 1rem; font-weight: bold; }
-.form input, .form select, .form textarea { width: 100%; padding: 0.6rem; margin-top: 0.3rem; border: 1px solid #bbb; border-radius: 5px; font-size: 1rem; }
+.form input, .form select, .form textarea { width: 100%; padding: 0.6rem; margin-top: 0.3rem; border: 1px solid var(--beige-dark); border-radius: 5px; font-size: 1rem; background: #fff; }
+.form input:focus, .form select:focus, .form textarea:focus { outline: 2px solid var(--lime); border-color: var(--lime); }
+
+/* Messages */
+.alert { max-width: 500px; margin: 0 auto 1.5rem; padding: 1rem 1.2rem; border-radius: 6px; text-align: left; }
+.alert-success { background: #F0F7D9; border: 1px solid var(--lime-dark); text-align: center; }
+.alert-error { background: #ffebee; border: 1px solid #c62828; color: #b71c1c; }
 
 /* Footer and WhatsApp button */
-footer { text-align: center; padding: 1.5rem; background: #1b5e20; color: #fff; }
-footer a { color: #c8e6c9; }
-.whatsapp-float { position: fixed; bottom: 20px; right: 20px; background: #25d366; color: #fff; text-decoration: none; padding: 0.8rem 1.2rem; border-radius: 50px; font-weight: bold; box-shadow: 0 3px 10px rgba(0,0,0,0.3); }
+footer { text-align: center; padding: 1.5rem; background: var(--ink); color: var(--cream); }
+footer a { color: var(--lime); }
+.whatsapp-float { position: fixed; bottom: 20px; right: 20px; background: #25d366; color: #1a1a1a; text-decoration: none; padding: 0.8rem 1.2rem; border-radius: 50px; font-weight: bold; box-shadow: 0 3px 10px rgba(0,0,0,0.3); }
 
 /* Phones */
 @media (max-width: 700px) {
