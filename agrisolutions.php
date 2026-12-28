@@ -2,7 +2,7 @@
 
 <section class="page-banner">
     <h1>Agrisolutions</h1>
-    <p>Practical solutions for farmers</p>
+    <p> Here are our practical solutions for farmers</p>
 </section>
 
 <section class="section">

@@ -18,3 +18,7 @@ function normalize_phone($phone) {
 function is_valid_phone($phone) {
     return preg_match('/^254[17]\d{8}$/', $phone) === 1;
 }
+// Coloured label for a booking status
+function status_badge($status) {
+    return '<span class="badge badge-' . e($status) . '">' . e(ucfirst($status)) . '</span>';
+}
