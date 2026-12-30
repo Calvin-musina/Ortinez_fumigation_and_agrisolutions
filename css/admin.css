@@ -70,3 +70,17 @@ td a { color: var(--olive); }
     .admin-sidebar { width: 100%; display: flex; flex-wrap: wrap; padding: 0; }
     .admin-sidebar a { padding: 0.7rem 1rem; }
 }
+/* Forms in the admin area */
+.admin-form { max-width: 520px; background: #fff; border: 1px solid var(--beige-dark); border-radius: 8px; padding: 1.5rem; margin-top: 1rem; }
+.admin-form label { display: block; margin-top: 1rem; font-weight: bold; }
+.admin-form input[type="text"], .admin-form input[type="number"], .admin-form input[type="file"], .admin-form select, .admin-form textarea { width: 100%; padding: 0.6rem; margin-top: 0.3rem; border: 1px solid var(--beige-dark); border-radius: 5px; font-size: 1rem; }
+.admin-form input:focus, .admin-form select:focus, .admin-form textarea:focus { outline: 2px solid var(--lime); border-color: var(--lime); }
+.admin-form label.check { font-weight: normal; }
+.admin-form button { margin-top: 1.5rem; }
+.cancel-link { margin-left: 1rem; color: var(--olive); }
+
+/* Extra buttons and labels */
+.btn-secondary { background: var(--beige); border: 1px solid var(--beige-dark); }
+.btn-secondary:hover { background: var(--beige-dark); }
+.badge-active { background: #DDEFB0; color: #3F5A08; }
+.badge-hidden { background: #E5E0D2; color: #6B6552; }
