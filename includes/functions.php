@@ -22,3 +22,12 @@ function is_valid_phone($phone) {
 function status_badge($status) {
     return '<span class="badge badge-' . e($status) . '">' . e(ucfirst($status)) . '</span>';
 }
+// Show a price nicely, or a message if none was set
+function format_price($price) {
+    if ($price === null) {
+        return 'Contact us for price';
+    }
+    $p = (float) $price;
+    $decimals = ($p == floor($p)) ? 0 : 2;
+    return 'KES ' . number_format($p, $decimals);
+}

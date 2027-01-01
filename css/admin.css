@@ -84,3 +84,5 @@ td a { color: var(--olive); }
 .btn-secondary:hover { background: var(--beige-dark); }
 .badge-active { background: #DDEFB0; color: #3F5A08; }
 .badge-hidden { background: #E5E0D2; color: #6B6552; }
+.thumb { display: block; width: 60px; height: 60px; object-fit: cover; border-radius: 6px; border: 1px solid var(--beige-dark); margin: 0.4rem 0; }
+.admin-form .thumb { width: 120px; height: 120px; }

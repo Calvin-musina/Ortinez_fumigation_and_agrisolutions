@@ -64,3 +64,8 @@ footer a { color: var(--lime); }
     nav { flex-direction: column; gap: 0.8rem; }
     nav ul { flex-wrap: wrap; justify-content: center; gap: 0.8rem; }
 }
+/* Products on the public site */
+.product-img { width: 100%; height: 160px; object-fit: cover; border-radius: 6px; margin-bottom: 0.8rem; }
+.price { font-weight: bold; color: var(--olive); margin: 0.5rem 0; }
+.stock-out { color: #b71c1c; font-weight: bold; }
+.section h2.sub-heading { margin-top: 3rem; }

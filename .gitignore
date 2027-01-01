@@ -1,0 +1,20 @@
+# Secrets
+includes/db.php
+includes/mpesa_config.php
+.env
+
+# Uploaded files (keep the folder and its protection file)
+uploads/*
+!uploads/.gitkeep
+!uploads/.htaccess
+
+# Database exports containing real data
+database/*.sql
+!database/schema.sql
+
+# Logs, Windows and editor files
+*.log
+Thumbs.db
+.DS_Store
+.vscode/
+.idea/
