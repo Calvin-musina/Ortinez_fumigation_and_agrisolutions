@@ -46,9 +46,10 @@ include 'includes/header.php';
             <?php endforeach; ?>
 
             <div class="card">
-                <h3>Herbicides</h3>
-                <p>Quality herbicides on sale for your farm.</p>
-            </div>
+    <h3>Herbicides</h3>
+    <p>Quality herbicides on sale for your farm.</p>
+    <a href="agrisolutions.php#products" class="btn">View Products</a>
+</div>
         </div>
         <a href="agrisolutions.php" class="btn">Learn More</a>
     </section>

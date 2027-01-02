@@ -33,6 +33,8 @@ include 'includes/header.php';
 
 <section class="section alt">
     <h2>Herbicides &amp; Products</h2>
+<section class="section alt" id="products">
+    <h2>Herbicides &amp; Products</h2>    
 
     <?php if (empty($products)): ?>
         <p>Contact us for available herbicides and prices.</p>
